@@ -166,7 +166,7 @@ const PORT = process.env.PORT || 3001;
 
 initDB()
     .then(() => {
-        app.listen(PORT, () => {
+        app.listen(PORT, '0.0.0.0', () => {
             console.log(`Mention server running on port ${PORT}`);
             console.log(`Stats: http://localhost:${PORT}/stats`);
         });
